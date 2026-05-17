@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Zudem ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1200&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:42px;
+color:#ff4d6d;
+margin-bottom:15px;
+animation:fade 2s ease;
+}
+
+.hero p{
+font-size:18px;
+max-width:500px;
+line-height:1.7;
+opacity:.9;
+animation:fade 3s ease;
+}
+
+.btn{
+margin-top:30px;
+padding:14px 30px;
+border:none;
+border-radius:50px;
+background:#ff4d6d;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section{
+padding:70px 20px;
+text-align:center;
+}
+
+.section h2{
+font-size:32px;
+margin-bottom:20px;
+color:#ff4d6d;
+}
+
+.counter{
+font-size:22px;
+line-height:2;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+margin-top:30px;
+}
+
+.gallery img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+}
+
+.message{
+max-width:700px;
+margin:auto;
+font-size:18px;
+line-height:2;
+opacity:.9;
+}
+
+.final{
+height:60vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.final h1{
+font-size:38px;
+color:#ff4d6d;
+margin-bottom:20px;
+}
+
+.final p{
+opacity:.8;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+overflow:hidden;
+}
+
+.hearts span{
+position:absolute;
+bottom:-50px;
+font-size:20px;
+animation:rise 10s linear infinite;
+opacity:.6;
+}
+
+@keyframes rise{
+0%{
+transform:translateY(0) rotate(0);
+opacity:0;
+}
+30%{
+opacity:.7;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+audio{
+display:none;
+}
+
+@media(max-width:600px){
+
+.hero h1{
+font-size:32px;
+}
+
+.section h2{
+font-size:26px;
+}
+
+.message{
+font-size:16px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+<span style="left:10%">❤️</span>
+<span style="left:30%;animation-delay:2s;">❤️</span>
+<span style="left:50%;animation-delay:4s;">❤️</span>
+<span style="left:70%;animation-delay:1s;">❤️</span>
+<span style="left:90%;animation-delay:3s;">❤️</span>
+</div>
+
+<section class="hero">
+<h1>İyi ki Doğdun Zude ❤️</h1>
+
+<p>
+Bazı insanlar hayatımıza girer ve her şeyi değiştirir...  
+Sen benim hayatıma gelen en güzel şey oldun.
+</p>
+
+<button class="btn" onclick="document.getElementById('music').play()">
+Bize Dokun
+</button>
+</section>
+
+<section class="section">
+<h2>Bizim Hikâyemiz ⏳</h2>
+
+<div class="counter" id="counter"></div>
+</section>
+
+<section class="section">
+<h2>Anılarımız 📸</h2>
+
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=800&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=800&auto=format&fit=crop">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&auto=format&fit=crop">
+</div>
+</section>
+
+<section class="section">
+<h2>Sana Söylemek İstediklerim ❤️</h2>
+
+<div class="message">
+Bazen bir insan gelir ve bütün hayatının yönünü değiştirir.  
+Sen benim en güzel tesadüfüm değil, en güzel gerçeğim oldun.  
+Ne olursa olsun seni sevmekten vazgeçmeyeceğim.
+</div>
+</section>
+
+<section class="final">
+<h1>İyi ki Varsın 🌙</h1>
+
+<p>
+Bu sadece bir site değil…  
+Sana olan sevgimin küçük bir hatırası ❤️
+</p>
+
+<br><br>
+
+<p>— Fırat</p>
+</section>
+
+<audio id="music" loop>
+<source src="MUSIC-LINK.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const startDate = new Date("2026-01-13T00:00:00");
+
+function updateCounter(){
+
+const now = new Date();
+const diff = now - startDate;
+
+const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+const minutes = Math.floor((diff / (1000 * 60)) % 60);
+const seconds = Math.floor((diff / 1000) % 60);
+
+document.getElementById("counter").innerHTML =
+`${days} Gün ${hours} Saat ${minutes} Dakika ${seconds} Saniye`;
+}
+
+setInterval(updateCounter,1000);
+updateCounter();
+</script>
+
+</body>
+</html>
